@@ -1,3 +1,3 @@
 # Moss enumeration
 
-Made-up text for a test.
+Written text for a test.
