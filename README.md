@@ -1,2 +1,3 @@
-# moss-enum-3117
-Enumeration test
+# Moss enumeration
+
+Made-up text for a test.
