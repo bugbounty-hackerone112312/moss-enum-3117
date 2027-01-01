@@ -1,0 +1,11 @@
+name: After deploy
+on: deployment_status
+permissions:
+  contents: read
+jobs:
+  report:
+    if: github.event.deployment_status.state == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: echo "::notice title=OWNER FILE::sha=${GITHUB_SHA:0:12} ref='$GITHUB_REF' actor=$GITHUB_ACTOR"
